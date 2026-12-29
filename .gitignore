@@ -1,0 +1,9 @@
+# Public documentation only. Keep builds, source, local settings and credentials out of Git.
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/media/
+/media/*
+!/media/fynox.png
+!/media/launcher.png

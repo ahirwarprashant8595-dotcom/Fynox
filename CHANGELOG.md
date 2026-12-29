@@ -1,0 +1,103 @@
+# Fynox Client changelog
+
+[Download Fynox](https://fynoxclient.online/) · [Installation guide](README.md#first-launch) · [Website updates](#website-updates)
+
+This history starts with **1.1.25**, the earliest verified Fynox build. The two beta builds are marked separately.
+
+## 1.2.13
+
+- Added control layout imports for Pojav v1–8 and Mojo v9. Fresh installs use FF111 by default. Updates preserve saved controls.
+- Restored the Fynox menu in Java Edition landscape mode and separated file checks from active downloads in the progress display.
+- Fixed graphics errors during Fabric 26.4.1 startup and a crash when leaving Rust Edition.
+
+## 1.2.12
+
+- Expanded the download options to seven builds, including Universal, Universal 32-bit, Universal 64-bit and four processor-specific APKs.
+- Brought the Custom HUD, joystick and action buttons to the Android builds. Touch controls hide when a keyboard or mouse takes over.
+
+## 1.2.11
+
+- Added optional update checks and a consistent appearance across launcher screens.
+- Added crash report previews, **Share logs** and launch troubleshooting options.
+- Added a separate 32-bit ARM build.
+
+## 1.2.10
+
+- Added an About page with project credits and version information.
+- Added a dedicated ARM64 download alongside the main APK.
+
+## 1.2.9
+
+- Simplified local profile creation so players could create a profile directly from the launcher.
+
+## 1.2.8
+
+- Added release build optimizations and obfuscation for selected launcher components.
+
+## 1.2.7
+
+- Added per-player headwear and public skin lookup by username for local profiles. A matching skin does not authenticate an account.
+
+## 1.2.6
+
+- Added an animated home screen, launcher companions and touch feedback.
+
+## 1.2.5
+
+- Improved messages and recovery options when Minecraft Services refuses a sign-in request.
+
+## 1.2.4
+
+- Added the animated Moonfox cape preview, account grid and local profile form.
+- Updated the Mods & Packs menu and startup screen.
+
+## 1.2.3
+
+- Added translucent home panels, clearer action labels and a revised account selector.
+
+## 1.2.2
+
+- Updated Home and Settings with a shared dark theme and refined the player preview.
+
+## 1.2.1
+
+- Added the home screen player preview, profile skin loading and a fallback skin.
+- Required a selected account before launching a game.
+
+## 1.2.0
+
+- Released the new Android package with local profiles, app-specific storage, private crash logs and a preview before sharing device information.
+
+### 1.2.0-beta2
+
+- Introduced the browser-based Microsoft sign-in flow. Access to Minecraft Services still depends on approval.
+
+### 1.2.0-beta1
+
+- Introduced the separate Fynox app package, a smaller set of permissions and revised file sharing.
+
+## 1.1.29
+
+- Added the fox banner, touch settings and new cape artwork. Updated cape support across several game versions.
+
+## 1.1.28
+
+- Updated the Rust Edition game libraries and launcher screen transitions.
+
+## 1.1.27
+
+- Added cape equipment and visibility controls, with guidance for seeing changes in third person.
+
+## 1.1.26
+
+- Updated the home background, action buttons and launcher icons.
+
+## 1.1.25
+
+- Early Fynox Android build with launcher profiles, game controls and the cosmetics studio.
+
+## Website updates
+
+- Added Android model search, a manual system selector and alternate download links.
+- Added a 3D feature selector, separate pages for the launcher tools, an interactive studio and searchable help.
+- Added the Crystal Hunt browser demo with three worlds, touch and keyboard controls, a five-crystal challenge and replay.
