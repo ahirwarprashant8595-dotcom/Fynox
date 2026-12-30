@@ -8,9 +8,17 @@
 
 **Fynox Client** is an independent Android launcher for Minecraft Java Edition. Choose a game version, set up your touch controls and preview your skin and cape before you play.
 
-## Android release · 1.2.15
+## Android release · 1.2.16
 
-Look for the **orange fox** beside player names in Rust Edition 26.3. Switch to third-person view to see your own badge.
+Look for the **orange fox** beside player names in Rust Edition 26.3. Switch to third-person view to see your own badge. The [homepage](https://fynoxclient.online/) now shows the number of active multiplayer sessions with sharing enabled.
+
+### Redeem a badge
+
+1. In **Settings → Badge rewards**, enter your full FY code and tap **Redeem**.
+2. Pick **VIP**, **Founder** or **Fox only**. Leave **Fox badge** and **Cape → Multiplayer sharing** enabled.
+3. Launch Rust Edition. Both players need 1.2.16 or later to see the titles.
+
+Each player code works once within seven days of issue. Once redeemed, it belongs to that installation until revoked. Clearing app data or uninstalling removes access. Keep the same app edition when updating. A badge grants no server permissions.
 
 ### Play with friends
 

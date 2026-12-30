@@ -4,6 +4,15 @@
 
 This history starts with **1.1.25**, the earliest verified Fynox build. The two beta builds are marked separately.
 
+## 1.2.16
+
+- Redeem VIP and Founder codes in **Settings → Badge rewards**. Select **Fox only** to hide the title without losing it.
+- Rust Edition 26.3 shows the selected title beside the fox. The owner can pair one installation to display the Owner badge. Pairing gives no dashboard or server permissions.
+- Both players need 1.2.16, Fox badge and Multiplayer sharing enabled on the same server. Older clients keep their existing cosmetic support.
+- The homepage shows the number of sharing sessions active in the last 45 seconds. It hides the count when the service is unavailable.
+
+Codes are single-use and the reward stays with the installation. Update over your current app to keep access. [Download the matching Android edition](https://fynoxclient.online/) or use **Updates → Download → Install** on 1.2.14 or later.
+
 ## 1.2.15
 
 - Added an orange fox beside visible player names in Rust Edition 26.3. Use third-person view to see your own badge.
