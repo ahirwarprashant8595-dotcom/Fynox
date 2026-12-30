@@ -4,6 +4,15 @@
 
 This history starts with **1.1.25**, the earliest verified Fynox build. The two beta builds are marked separately.
 
+## 1.2.17
+
+- Dragon, Snow bunny and Little ghost sit on a free shoulder in Rust Edition 26.3 and move with the player.
+- Choose a pet in **Pets → Rust shoulder pet** and switch to third person. Your own pet works with multiplayer sharing off.
+- First person, menus and Java Edition stay clear of the floating pet. Players using 1.2.17 also see the shoulder placement on nearby players who share their pets.
+- Rotate the player in the [interactive preview](https://fynoxclient.online/pets/) to see the new position.
+
+Keep your current edition when updating. [Download the matching Android APK](https://fynoxclient.online/) or open **Updates → Download → Install** on 1.2.14 or later.
+
 ## 1.2.16
 
 - Redeem VIP and Founder codes in **Settings → Badge rewards**. Select **Fox only** to hide the title without losing it.

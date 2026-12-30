@@ -8,7 +8,13 @@
 
 **Fynox Client** is an independent Android launcher for Minecraft Java Edition. Choose a game version, set up your touch controls and preview your skin and cape before you play.
 
-## Android release · 1.2.16
+## Android release · 1.2.17
+
+### Bring a pet along
+
+Choose **Dragon**, **Snow bunny** or **Little ghost** in **Pets** and turn on **Rust shoulder pet**. Launch Rust Edition 26.3 and switch to third person. Your companion rides on your shoulder as you move. First person and menus stay clear. [Try the shoulder preview](https://fynoxclient.online/pets/).
+
+Your own companion works with sharing off. Friends need 1.2.17 or later to see the new placement. The Java game screen no longer displays the floating pet.
 
 Look for the **orange fox** beside player names in Rust Edition 26.3. Switch to third-person view to see your own badge. The [homepage](https://fynoxclient.online/) now shows the number of active multiplayer sessions with sharing enabled.
 
