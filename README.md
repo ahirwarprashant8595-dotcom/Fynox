@@ -8,16 +8,24 @@
 
 **Fynox Client** is an independent Android launcher for Minecraft Java Edition. Choose a game version, set up your touch controls and preview your skin and cape before you play.
 
-## Android release · 1.2.14
+## Android release · 1.2.15
 
-**Already using 1.2.13 or earlier?** Back up your worlds, [download your current edition](https://fynoxclient.online/) and install it over the existing app. Keep the 32-bit edition if you use Fynox 32-bit.
+Look for the **orange fox** beside player names in Rust Edition 26.3. Switch to third-person view to see your own badge.
 
-| What's new | Where to find it |
+### Play with friends
+
+Join the same server address with **Multiplayer sharing** enabled. Nearby players on 1.2.14 or later can see shared capes, headwear and pets. Both players need 1.2.15 or later for fox badges.
+
+| Setting | What it controls |
 | --- | --- |
-| **In-app updates** | Starting with 1.2.14, open **Updates** to download future releases. Fynox checks the file and signing certificate before Android asks you to confirm installation. |
-| **Shared cosmetics** | In **Rust Edition 26.3**, nearby Fynox players can see your Moonfox cape, headwear and pet. Both players need 1.2.14 or later, the same server address and sharing enabled. |
+| **Settings → Fox badge** | Show foxes beside visible player names and share your badge. Turn it off to hide badges while keeping your other cosmetics. |
+| **Cape → Multiplayer sharing** | Share your cosmetics and badge with nearby Fynox players. Turn it off to stop sharing altogether. |
 
-Sharing is on by default. To turn it off, open **Cape → Multiplayer sharing** before launching the game. Sharing sessions expire after 45 seconds of inactivity. [Read how sharing works](https://fynoxclient.online/faq/).
+Both settings are on by default. Changes apply the next time you launch Rust Edition. The fox marks a shared session. It does not verify a player's identity or staff status. [Read how sharing works](https://fynoxclient.online/faq/).
+
+### Update Fynox
+
+Back up your worlds first. On **1.2.14 or later**, open **Updates → Download → Install** and confirm in Android. On older versions, [download the matching APK](https://fynoxclient.online/) and install it over the existing app. Keep the 32-bit edition if you use Fynox 32-bit.
 
 [Full release history](CHANGELOG.md) &nbsp; · &nbsp; [Installation](#first-launch) &nbsp; · &nbsp; [FAQ](https://fynoxclient.online/faq/)
 

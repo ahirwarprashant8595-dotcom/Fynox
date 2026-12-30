@@ -4,6 +4,14 @@
 
 This history starts with **1.1.25**, the earliest verified Fynox build. The two beta builds are marked separately.
 
+## 1.2.15
+
+- Added an orange fox beside visible player names in Rust Edition 26.3. Use third-person view to see your own badge.
+- Added **Settings → Fox badge**. Turn it off before launching to hide badges and stop sharing yours. Your cape, headwear and pet settings stay the same.
+- To see each other's badges, both players need Fynox 1.2.15 or later, the same server address and both **Fox badge** and **Multiplayer sharing** enabled. Hidden name tags stay hidden. Players on 1.2.14 can still share their other cosmetics.
+
+**Updating from 1.2.14?** Back up your worlds, open **Updates** in the launcher and choose **Download**. Once Fynox verifies the APK, tap **Install** and confirm in Android. For earlier versions, [download the matching APK](https://fynoxclient.online/).
+
 ## 1.2.14
 
 - Added in-app downloads for future updates. Fynox verifies the file size, checksum, package, version and signing certificate before opening the Android installer.
