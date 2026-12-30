@@ -8,15 +8,22 @@
 
 **Fynox Client** is an independent Android launcher for Minecraft Java Edition. Choose a game version, set up your touch controls and preview your skin and cape before you play.
 
-## Android release · 1.2.13
+## Android release · 1.2.14
 
-New installs start with **FF111**. Updates keep your saved layout. You can now import Pojav v1–8 and Mojo v9 controls. This release also restores the landscape menu in Java Edition, shows when the launcher checks or downloads files, and fixes crashes during Fabric startup and Rust Edition exit.
+**Already using 1.2.13 or earlier?** Back up your worlds, [download your current edition](https://fynoxclient.online/) and install it over the existing app. Keep the 32-bit edition if you use Fynox 32-bit.
+
+| What's new | Where to find it |
+| --- | --- |
+| **In-app updates** | Starting with 1.2.14, open **Updates** to download future releases. Fynox checks the file and signing certificate before Android asks you to confirm installation. |
+| **Shared cosmetics** | In **Rust Edition 26.3**, nearby Fynox players can see your Moonfox cape, headwear and pet. Both players need 1.2.14 or later, the same server address and sharing enabled. |
+
+Sharing is on by default. To turn it off, open **Cape → Multiplayer sharing** before launching the game. Sharing sessions expire after 45 seconds of inactivity. [Read how sharing works](https://fynoxclient.online/faq/).
 
 [Full release history](CHANGELOG.md) &nbsp; · &nbsp; [Installation](#first-launch) &nbsp; · &nbsp; [FAQ](https://fynoxclient.online/faq/)
 
 ### Get the right APK
 
-Visit [fynoxclient.online](https://fynoxclient.online/), tap **Download APK** and search for your phone model. Check the suggested system before downloading. If you already use **Fynox 32-bit**, choose 32-bit again to update it.
+Visit [fynoxclient.online](https://fynoxclient.online/), tap **Download APK** and search for your phone model. Check the suggested system before downloading. On a first install, choose **Universal** if you're unsure.
 
 <details>
 <summary><strong>All seven Android downloads</strong></summary>
@@ -38,7 +45,7 @@ Visit [fynoxclient.online](https://fynoxclient.online/), tap **Download APK** an
 1. Back up your worlds before updating. Open the downloaded APK to install Fynox.
 2. Choose a local profile for offline play. Microsoft sign-in is pending Minecraft Services approval.
 3. Select your game version and let the first download finish. Game resources download separately. Licensed content requires a valid license.
-4. Open **Controls** to adjust the layout. New installs start with **FF111**. To use your own layout, choose **Import controls**, select a supported JSON file and tap **Apply**.
+4. Open **Controls** to adjust the layout. New installs start with **FF111**. To use your own layout, choose **Import controls**, select a Pojav v1–8 or Mojo v9 JSON file and tap **Apply**.
 
 ## Explore the interactive demo
 

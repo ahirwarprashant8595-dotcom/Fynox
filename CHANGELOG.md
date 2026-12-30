@@ -4,6 +4,14 @@
 
 This history starts with **1.1.25**, the earliest verified Fynox build. The two beta builds are marked separately.
 
+## 1.2.14
+
+- Added in-app downloads for future updates. Fynox verifies the file size, checksum, package, version and signing certificate before opening the Android installer.
+- Added Moonfox cape, headwear and pet sharing in Rust Edition 26.3. Nearby players using Fynox 1.2.14 or later can see each other's choices when they connect to the same server address with sharing enabled.
+- Added **Cape → Multiplayer sharing**. Sharing is on by default. Turn it off before launching to opt out. Sessions expire after 45 seconds of inactivity. Java Edition does not support shared cosmetics.
+
+**Upgrading from 1.2.13 or earlier?** Back up your worlds and [install the matching APK](https://fynoxclient.online/) over your existing app. Starting with 1.2.14, use **Updates** in the launcher.
+
 ## 1.2.13
 
 - Added control layout imports for Pojav v1–8 and Mojo v9. Fresh installs use FF111 by default. Updates preserve saved controls.
