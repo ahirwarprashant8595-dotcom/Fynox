@@ -63,7 +63,7 @@ Try the [3D feature selector](https://fynoxclient.online/features/), compare [sk
 
 ## Help and feedback
 
-[Read the FAQ](https://fynoxclient.online/faq/) or [join the Fynox Discord](https://discord.gg/ag6qBr3hW). When reporting a bug, include your Android version, Fynox version and steps to reproduce it. Remove personal details from screenshots and logs before sharing.
+[Read the FAQ](https://fynoxclient.online/faq/) or [join the Fynox Discord](https://fynoxclient.online/discord). When reporting a bug, include your Android version, Fynox version and steps to reproduce it. Remove personal details from screenshots and logs before sharing.
 
 ## Credits
 
